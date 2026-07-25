@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold-50: #fdf8ec;
+  --color-gold-100: #faeece;
+  --color-gold-200: #f4da97;
+  --color-gold-300: #edc15d;
+  --color-gold-400: #C9A84C;
+  --color-gold-500: #b8902e;
+  --color-gold-600: #9a7421;
+  --color-gold-700: #7c5a1a;
+  --color-gold-800: #644618;
+  --color-gold-900: #4e3516;
+
+  --color-neutral-50: #fafafa;
+  --color-neutral-100: #f5f5f5;
+  --color-neutral-200: #e5e5e5;
+  --color-neutral-300: #d4d4d4;
+  --color-neutral-400: #a3a3a3;
+  --color-neutral-500: #737373;
+  --color-neutral-600: #525252;
+  --color-neutral-700: #404040;
+  --color-neutral-800: #262626;
+  --color-neutral-900: #171717;
+  --color-neutral-950: #0a0a0a;
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background-color: #0a0a0a;
+  color: #f5f5f5;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-weight: 300;
+  scrollbar-width: thin;
+  scrollbar-color: #C9A84C #1f2937;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: rgba(201, 168, 76, 0.25);
+  color: #fdf8ec;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1f2937;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #C9A84C 0%, #7c5a1a 100%);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #edc15d 0%, #9a7421 100%);
+}
